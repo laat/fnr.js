@@ -24,8 +24,8 @@
     "fnr.js": "^2.1.3"
   },
   "devDependencies": {
-    "@babel/cli": "8.1.5",
-    "@babel/core": "8.1.5",
+    "@babel/cli": "8.1.7",
+    "@babel/core": "8.1.7",
     "fnr-testdata": "1.0.0",
     "npm-run-all2": "9.1.0"
   },
