@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@babel/cli": "8.1.8",
-    "@babel/core": "8.1.8"
+    "@babel/core": "8.1.9"
   },
   "files": [
     "lib"
